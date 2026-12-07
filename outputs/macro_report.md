@@ -45,18 +45,18 @@
 
 | currency   |   obs | first      | last       |   latest_rate |   period_change_pct |   ann_vol_30d_pct |   max_drawdown_pct |   level_zscore |
 |:-----------|------:|:-----------|:-----------|--------------:|--------------------:|------------------:|-------------------:|---------------:|
-| CHF        |  3054 | 2015-01-02 | 2026-12-04 |        0.9223 |              -23.28 |              5.73 |             -25.07 |          -1.53 |
-| CZK        |  3054 | 2015-01-02 | 2026-12-04 |       24.398  |              -11.9  |              2.05 |             -18.07 |          -1.09 |
-| GBP        |  3054 | 2015-01-02 | 2026-12-04 |        0.8341 |                6.94 |              2.48 |             -11.4  |          -0.37 |
-| HUF        |  3054 | 2015-01-02 | 2026-12-04 |      369.65   |               15.97 |              6.99 |             -18.84 |           0.52 |
-| JPY        |  3054 | 2015-01-02 | 2026-12-04 |      173.95   |               19.79 |              6.67 |             -23.44 |           1.64 |
-| NOK        |  3054 | 2015-01-02 | 2026-12-04 |       10.7485 |               18.87 |              6.77 |             -22.93 |           0.46 |
-| PLN        |  3054 | 2015-01-02 | 2026-12-04 |        4.449  |                3.34 |              5    |             -16.59 |           0.47 |
-| SEK        |  3054 | 2015-01-02 | 2026-12-04 |       11.236  |               18.65 |              4.5  |             -12.24 |           1.1  |
-| TRY        |  3054 | 2015-01-02 | 2026-12-04 |       55.082  |             1844.16 |              5.65 |             -36.87 |           2.2  |
-| USD        |  3054 | 2015-01-02 | 2026-12-04 |        1.0801 |              -10.31 |              5.55 |             -23.44 |          -0.82 |
+| CHF        |  3055 | 2015-01-02 | 2026-12-07 |        0.9259 |              -22.98 |              5.82 |             -25.07 |          -1.48 |
+| CZK        |  3055 | 2015-01-02 | 2026-12-07 |       24.387  |              -11.94 |              2    |             -18.07 |          -1.1  |
+| GBP        |  3055 | 2015-01-02 | 2026-12-07 |        0.8367 |                7.27 |              2.63 |             -11.4  |          -0.32 |
+| HUF        |  3055 | 2015-01-02 | 2026-12-07 |      369.35   |               15.87 |              6.98 |             -18.84 |           0.51 |
+| JPY        |  3055 | 2015-01-02 | 2026-12-07 |      174.31   |               20.04 |              6.61 |             -23.44 |           1.65 |
+| NOK        |  3055 | 2015-01-02 | 2026-12-07 |       10.744  |               18.82 |              6.75 |             -22.93 |           0.45 |
+| PLN        |  3055 | 2015-01-02 | 2026-12-07 |        4.43   |                2.9  |              5.15 |             -16.59 |           0.36 |
+| SEK        |  3055 | 2015-01-02 | 2026-12-07 |       11.214  |               18.41 |              4.55 |             -12.24 |           1.07 |
+| TRY        |  3055 | 2015-01-02 | 2026-12-07 |       55.4345 |             1856.6  |              5.98 |             -36.87 |           2.22 |
+| USD        |  3055 | 2015-01-02 | 2026-12-07 |        1.0865 |               -9.78 |              5.92 |             -23.44 |          -0.7  |
 
-- ECB deposit facility rate (latest): **2.50%** as of 2026-12-04
+- ECB deposit facility rate (latest): **2.50%** as of 2026-12-07
 
 ## Cross-country macro scorecard
 *Source: World Bank — World Development Indicators (1990:2026); z-scores vs each country's own history*
@@ -81,7 +81,7 @@
 
 ![Policy rates](policy_rates.png)
 
-- Latest Bank Rate: **4.00%** as of 2026-12-03 (6804 observations since 2000-01-04)
+- Latest Bank Rate: **4.00%** as of 2026-12-04 (6805 observations since 2000-01-04)
 
 ## IMF monthly CPI (second SDMX provider)
 *Source: IMF Data (data.imf.org), CPI dataset — monthly headline CPI index*
@@ -121,15 +121,15 @@
 
 | geo   |   credit_gap_pp | as_of      |
 |:------|----------------:|:-----------|
-| IT    |        -13.5622 | 2026-03-31 |
-| FR    |        -15.741  | 2026-03-31 |
-| JP    |          5.6702 | 2026-03-31 |
-| ES    |        -24.2876 | 2026-03-31 |
-| GB    |        -20.1244 | 2026-03-31 |
-| PL    |        -15.6248 | 2026-03-31 |
-| DE    |         -4.1759 | 2026-03-31 |
-| TR    |        -24.6759 | 2026-03-31 |
-| US    |        -11.3204 | 2026-03-31 |
+| IT    |        -12.071  | 2026-06-30 |
+| FR    |        -12.6648 | 2026-06-30 |
+| JP    |          4.9925 | 2026-06-30 |
+| ES    |        -22.5264 | 2026-06-30 |
+| GB    |        -16.2132 | 2026-06-30 |
+| PL    |        -14.0131 | 2026-06-30 |
+| DE    |         -3.6301 | 2026-06-30 |
+| TR    |        -23.4506 | 2026-06-30 |
+| US    |         -9.4095 | 2026-06-30 |
 
 ## OECD Composite Leading Indicator (experimental source)
 *Source: OECD — amplitude-adjusted CLI, 100 = long-term trend. An independent 'is this economy turning?' cross-check on the scorecard.*
@@ -138,19 +138,19 @@
 
 | geo   |      cli | signal      | as_of      |
 |:------|---------:|:------------|:-----------|
-| GBR   | 101.426  | above trend | 2026-10-01 |
-| JPN   | 100.21   | above trend | 2026-10-01 |
-| ITA   | 100.043  | above trend | 2026-10-01 |
-| FRA   | 100.731  | above trend | 2026-10-01 |
-| ESP   |  99.3528 | below trend | 2026-10-01 |
-| DEU   | 101.161  | above trend | 2026-10-01 |
-| TUR   | 100.873  | above trend | 2026-10-01 |
-| USA   | 100.957  | above trend | 2026-10-01 |
+| GBR   | 101.186  | above trend | 2026-11-01 |
+| JPN   | 100.101  | above trend | 2026-11-01 |
+| ITA   |  99.5934 | below trend | 2026-11-01 |
+| FRA   | 100.802  | above trend | 2026-11-01 |
+| ESP   |  99.3729 | below trend | 2026-11-01 |
+| DEU   | 101.052  | above trend | 2026-11-01 |
+| TUR   | 101.007  | above trend | 2026-11-01 |
+| USA   | 100.938  | above trend | 2026-11-01 |
 
 ## National Bank of Ukraine
 *Source: NBU open data API — official UAH/USD rate. The one economy in the panel under acute stress, so it anchors the high end of the stress-index scale.*
 
-- Latest official UAH/USD: **45.11** as of 2026-12-07 (4359 observations since 2015-01-01)
+- Latest official UAH/USD: **45.03** as of 2026-12-08 (4360 observations since 2015-01-01)
 - Money supply M3: **+14.2% YoY** as of 2026-11-01
 
 ![Ukraine](nbu_ukraine.png)
@@ -219,8 +219,8 @@
 
 **EUR/USD — illustrative 5-step nowcast** (Holt exponential smoothing):
 
-- last actual: **1.08 ** (2026-12-04)
-- 5-step forecast: **1.07 ** (95% band 1.04 … 1.11)
+- last actual: **1.09 ** (2026-12-07)
+- 5-step forecast: **1.08 ** (95% band 1.04 … 1.11)
 - in-sample RMSE 0.01 vs naive-model RMSE 0.01 — the smoother barely beats naive; treat as illustrative.
 
 *Not a trading model — a workflow demo with an explicit naive benchmark.*
@@ -285,7 +285,7 @@
 | Japan          |               nan   |              1.2 |                 1   |           -0.2 | g>r — growing out |
 
 ## Run history (DuckDB)
-*22 metrics appended this run; 99 runs recorded in `data/history.duckdb`. Each refresh appends a dated snapshot rather than overwriting the last one.*
+*22 metrics appended this run; 100 runs recorded in `data/history.duckdb`. Each refresh appends a dated snapshot rather than overwriting the last one.*
 
 ![Stress history](stress_history.png)
 
