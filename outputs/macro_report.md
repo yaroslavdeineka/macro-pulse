@@ -1,14 +1,14 @@
 # Macro Pulse — monitor report
 
 ## US Treasury yield curve
-*Source: U.S. Department of the Treasury — daily par yield curve (2015-01-02 → 2026-12-10, 2986 trading days)*
+*Source: U.S. Department of the Treasury — daily par yield curve (2015-01-02 → 2026-12-11, 2987 trading days)*
 
 ![Yield curve](yield_curve.png)
 
 ![Curve surface](curve_heatmap.png)
 
-- Latest 10Y−3M spread: **57 bp**
-- Latest 10Y−2Y spread: **15 bp**
+- Latest 10Y−3M spread: **51 bp**
+- Latest 10Y−2Y spread: **14 bp**
 
 **Inversion episodes detected (10Y−3M):**
 
@@ -45,18 +45,18 @@
 
 | currency   |   obs | first      | last       |   latest_rate |   period_change_pct |   ann_vol_30d_pct |   max_drawdown_pct |   level_zscore |
 |:-----------|------:|:-----------|:-----------|--------------:|--------------------:|------------------:|-------------------:|---------------:|
-| CHF        |  3058 | 2015-01-02 | 2026-12-10 |        0.9324 |              -22.44 |              5.85 |             -25.07 |          -1.39 |
-| CZK        |  3058 | 2015-01-02 | 2026-12-10 |       24.474  |              -11.62 |              2.29 |             -18.07 |          -1.02 |
-| GBP        |  3058 | 2015-01-02 | 2026-12-10 |        0.8342 |                6.95 |              2.53 |             -11.4  |          -0.37 |
-| HUF        |  3058 | 2015-01-02 | 2026-12-10 |      367.63   |               15.33 |              6.97 |             -18.84 |           0.46 |
-| JPY        |  3058 | 2015-01-02 | 2026-12-10 |      174.98   |               20.5  |              6.92 |             -23.44 |           1.68 |
-| NOK        |  3058 | 2015-01-02 | 2026-12-10 |       10.648  |               17.76 |              6.64 |             -22.93 |           0.35 |
-| PLN        |  3058 | 2015-01-02 | 2026-12-10 |        4.4595 |                3.58 |              5.23 |             -16.59 |           0.54 |
-| SEK        |  3058 | 2015-01-02 | 2026-12-10 |       11.2745 |               19.05 |              3.86 |             -12.24 |           1.15 |
-| TRY        |  3058 | 2015-01-02 | 2026-12-10 |       55.4666 |             1857.74 |              6.07 |             -36.87 |           2.22 |
-| USD        |  3058 | 2015-01-02 | 2026-12-10 |        1.0855 |               -9.86 |              6.01 |             -23.44 |          -0.72 |
+| CHF        |  3059 | 2015-01-02 | 2026-12-11 |        0.9297 |              -22.67 |              5.85 |             -25.07 |          -1.43 |
+| CZK        |  3059 | 2015-01-02 | 2026-12-11 |       24.495  |              -11.55 |              2.3  |             -18.07 |          -1    |
+| GBP        |  3059 | 2015-01-02 | 2026-12-11 |        0.835  |                7.06 |              2.45 |             -11.4  |          -0.35 |
+| HUF        |  3059 | 2015-01-02 | 2026-12-11 |      368.43   |               15.59 |              6.99 |             -18.84 |           0.48 |
+| JPY        |  3059 | 2015-01-02 | 2026-12-11 |      174.42   |               20.12 |              6.96 |             -23.44 |           1.65 |
+| NOK        |  3059 | 2015-01-02 | 2026-12-11 |       10.726  |               18.62 |              6.83 |             -22.93 |           0.43 |
+| PLN        |  3059 | 2015-01-02 | 2026-12-11 |        4.4675 |                3.77 |              5.22 |             -16.59 |           0.58 |
+| SEK        |  3059 | 2015-01-02 | 2026-12-11 |       11.2785 |               19.09 |              3.77 |             -12.24 |           1.16 |
+| TRY        |  3059 | 2015-01-02 | 2026-12-11 |       55.4064 |             1855.61 |              5.8  |             -36.87 |           2.21 |
+| USD        |  3059 | 2015-01-02 | 2026-12-11 |        1.082  |              -10.16 |              5.88 |             -23.44 |          -0.79 |
 
-- ECB deposit facility rate (latest): **2.50%** as of 2026-12-10
+- ECB deposit facility rate (latest): **2.50%** as of 2026-12-11
 
 ## Cross-country macro scorecard
 *Source: World Bank — World Development Indicators (1990:2026); z-scores vs each country's own history*
@@ -81,7 +81,7 @@
 
 ![Policy rates](policy_rates.png)
 
-- Latest Bank Rate: **4.00%** as of 2026-12-09 (6808 observations since 2000-01-04)
+- Latest Bank Rate: **4.00%** as of 2026-12-10 (6809 observations since 2000-01-04)
 
 ## IMF monthly CPI (second SDMX provider)
 *Source: IMF Data (data.imf.org), CPI dataset — monthly headline CPI index*
@@ -150,7 +150,7 @@
 ## National Bank of Ukraine
 *Source: NBU open data API — official UAH/USD rate. The one economy in the panel under acute stress, so it anchors the high end of the stress-index scale.*
 
-- Latest official UAH/USD: **45.25** as of 2026-12-11 (4363 observations since 2015-01-01)
+- Latest official UAH/USD: **45.24** as of 2026-12-14 (4366 observations since 2015-01-01)
 - Money supply M3: **+14.2% YoY** as of 2026-11-01
 
 ![Ukraine](nbu_ukraine.png)
@@ -211,15 +211,15 @@
 
 **10Y-3M spread — illustrative 5-step nowcast** (Holt exponential smoothing):
 
-- last actual: **57.0 bp** (2026-12-10)
-- 5-step forecast: **57.01 bp** (95% band 25.23 … 88.79)
+- last actual: **51.0 bp** (2026-12-11)
+- 5-step forecast: **52.57 bp** (95% band 20.79 … 84.35)
 - in-sample RMSE 7.25 vs naive-model RMSE 5.4 — the smoother barely beats naive; treat as illustrative.
 
 *Not a trading model — a workflow demo with an explicit naive benchmark.*
 
 **EUR/USD — illustrative 5-step nowcast** (Holt exponential smoothing):
 
-- last actual: **1.09 ** (2026-12-10)
+- last actual: **1.08 ** (2026-12-11)
 - 5-step forecast: **1.08 ** (95% band 1.04 … 1.11)
 - in-sample RMSE 0.01 vs naive-model RMSE 0.01 — the smoother barely beats naive; treat as illustrative.
 
@@ -249,11 +249,11 @@
 
 |                        |   CAGR_pct |   ann_vol_pct |   sharpe |   max_drawdown_pct |   total_return_pct |
 |:-----------------------|-----------:|--------------:|---------:|-------------------:|-------------------:|
-| curve-signal strategy  |       0.96 |          6.06 |     0.19 |             -25.28 |              11.95 |
-| buy & hold 10Y (proxy) |       0.37 |          7.58 |     0.09 |             -28.61 |               4.53 |
-| cash (3M bills)        |       2.22 |          0.12 |    17.7  |               0    |              29.65 |
+| curve-signal strategy  |       1    |          6.06 |     0.19 |             -25.28 |              12.48 |
+| buy & hold 10Y (proxy) |       0.41 |          7.58 |     0.09 |             -28.61 |               5.02 |
+| cash (3M bills)        |       2.22 |          0.12 |    17.71 |               0    |              29.67 |
 
-- Sample: 2985 trading days; time in cash: **24.7%**
+- Sample: 2986 trading days; time in cash: **24.7%**
 
 ## Real (PPP-adjusted) exchange rates
 *ECB nominal rates deflated by relative CPI (World Bank), Germany as euro-area proxy. The gap between nominal and real change is the two economies' inflation differential.*
@@ -285,7 +285,7 @@
 | Japan          |               nan   |              1.2 |                 1   |           -0.2 | g>r — growing out |
 
 ## Run history (DuckDB)
-*22 metrics appended this run; 103 runs recorded in `data/history.duckdb`. Each refresh appends a dated snapshot rather than overwriting the last one.*
+*22 metrics appended this run; 104 runs recorded in `data/history.duckdb`. Each refresh appends a dated snapshot rather than overwriting the last one.*
 
 ![Stress history](stress_history.png)
 
