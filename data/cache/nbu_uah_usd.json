@@ -13100,4 +13100,7 @@
 ,{ 
 "exchangedate":"15.12.2026","r030":840,"cc":"USD","txt":"Долар США","enname":"US Dollar","rate":45.3354,"units":1,"rate_per_unit":45.3354,"group":"1","calcdate":"14.12.2026","special":"N"
  }
+,{ 
+"exchangedate":"16.12.2026","r030":840,"cc":"USD","txt":"Долар США","enname":"US Dollar","rate":45.3259,"units":1,"rate_per_unit":45.3259,"group":"1","calcdate":"15.12.2026","special":"N"
+ }
 ]
