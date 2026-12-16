@@ -45,16 +45,16 @@
 
 | currency   |   obs | first      | last       |   latest_rate |   period_change_pct |   ann_vol_30d_pct |   max_drawdown_pct |   level_zscore |
 |:-----------|------:|:-----------|:-----------|--------------:|--------------------:|------------------:|-------------------:|---------------:|
-| CHF        |  3061 | 2015-01-02 | 2026-12-15 |        0.9321 |              -22.47 |              5.77 |             -25.07 |          -1.39 |
-| CZK        |  3061 | 2015-01-02 | 2026-12-15 |       24.494  |              -11.55 |              2.32 |             -18.07 |          -1    |
-| GBP        |  3061 | 2015-01-02 | 2026-12-15 |        0.8368 |                7.29 |              2.26 |             -11.4  |          -0.31 |
-| HUF        |  3061 | 2015-01-02 | 2026-12-15 |      368.45   |               15.59 |              6.82 |             -18.84 |           0.48 |
-| JPY        |  3061 | 2015-01-02 | 2026-12-15 |      173.92   |               19.77 |              6.52 |             -23.44 |           1.63 |
-| NOK        |  3061 | 2015-01-02 | 2026-12-15 |       10.845  |               19.94 |              6.58 |             -22.93 |           0.56 |
-| PLN        |  3061 | 2015-01-02 | 2026-12-15 |        4.4655 |                3.72 |              5.15 |             -16.59 |           0.57 |
-| SEK        |  3061 | 2015-01-02 | 2026-12-15 |       11.3465 |               19.81 |              3.77 |             -12.24 |           1.25 |
-| TRY        |  3061 | 2015-01-02 | 2026-12-15 |       55.0071 |             1841.52 |              5.81 |             -36.87 |           2.18 |
-| USD        |  3061 | 2015-01-02 | 2026-12-15 |        1.0733 |              -10.88 |              5.84 |             -23.44 |          -0.95 |
+| CHF        |  3062 | 2015-01-02 | 2026-12-16 |        0.9326 |              -22.43 |              5.74 |             -25.07 |          -1.39 |
+| CZK        |  3062 | 2015-01-02 | 2026-12-16 |       24.519  |              -11.46 |              2.28 |             -18.07 |          -0.97 |
+| GBP        |  3062 | 2015-01-02 | 2026-12-16 |        0.8388 |                7.54 |              2.34 |             -11.4  |          -0.27 |
+| HUF        |  3062 | 2015-01-02 | 2026-12-16 |      367.48   |               15.29 |              6.77 |             -18.84 |           0.45 |
+| JPY        |  3062 | 2015-01-02 | 2026-12-16 |      173.42   |               19.43 |              6.07 |             -23.44 |           1.6  |
+| NOK        |  3062 | 2015-01-02 | 2026-12-16 |       10.8365 |               19.85 |              6.37 |             -22.93 |           0.55 |
+| PLN        |  3062 | 2015-01-02 | 2026-12-16 |        4.4683 |                3.79 |              4.94 |             -16.59 |           0.59 |
+| SEK        |  3062 | 2015-01-02 | 2026-12-16 |       11.3685 |               20.04 |              3.77 |             -12.24 |           1.28 |
+| TRY        |  3062 | 2015-01-02 | 2026-12-16 |       54.8929 |             1837.49 |              5.18 |             -36.87 |           2.17 |
+| USD        |  3062 | 2015-01-02 | 2026-12-16 |        1.0704 |              -11.12 |              5.15 |             -23.44 |          -1.01 |
 
 - ECB deposit facility rate (latest): **2.50%** as of 2026-12-16
 
@@ -66,22 +66,22 @@
 | country        |   gdp_growth_pct |   inflation_pct |   unemployment_pct |   govt_debt_gdp_pct |   stress_index |
 |:---------------|-----------------:|----------------:|-------------------:|--------------------:|---------------:|
 | Ukraine        |             1.82 |           12.73 |               9.83 |               58.72 |           0.61 |
-| United States  |             2.16 |            2.95 |               4.2  |              115.79 |           0.34 |
-| United Kingdom |             1.39 |            3.88 |               4.75 |              130.74 |           0.18 |
-| Germany        |             0.24 |            2.17 |               3.71 |               20.85 |          -0.15 |
+| United States  |             2.16 |            2.95 |               4.2  |              117.61 |           0.34 |
+| United Kingdom |             1.31 |            3.88 |               4.75 |              131.59 |           0.2  |
+| Germany        |             0.23 |            2.17 |               3.71 |               20.85 |          -0.15 |
 | Japan          |             1.19 |            3.17 |               2.45 |              nan    |          -0.29 |
-| France         |             0.84 |            0.94 |               7.54 |              nan    |          -0.31 |
-| Spain          |             2.82 |            2.67 |              10.38 |              105.64 |          -0.33 |
-| Italy          |             0.54 |            1.53 |               6.39 |               77.29 |          -0.36 |
-| Turkiye        |             3.6  |           34.88 |               8.52 |               25.51 |          -0.43 |
-| Poland         |             3.57 |            3.81 |               2.98 |               60.45 |          -0.43 |
+| France         |             0.8  |            0.94 |               7.54 |              nan    |          -0.3  |
+| Spain          |             2.59 |            2.67 |              10.38 |              105.36 |          -0.33 |
+| Italy          |             0.62 |            1.53 |               6.39 |               77.29 |          -0.33 |
+| Turkiye        |             3.74 |           34.88 |               8.52 |               26.74 |          -0.38 |
+| Poland         |             3.83 |            3.81 |               2.98 |               60.45 |          -0.44 |
 
 ## UK policy rate (experimental source)
 *Source: Bank of England IADB — Official Bank Rate (IUDBEDR)*
 
 ![Policy rates](policy_rates.png)
 
-- Latest Bank Rate: **4.00%** as of 2026-12-14 (6811 observations since 2000-01-04)
+- Latest Bank Rate: **4.00%** as of 2026-12-15 (6812 observations since 2000-01-04)
 
 ## IMF monthly CPI (second SDMX provider)
 *Source: IMF Data (data.imf.org), CPI dataset — monthly headline CPI index*
@@ -94,7 +94,7 @@
 | GBR   |           3.7 | 2026-10-01 |
 | ITA   |           5.5 | 2026-10-01 |
 | JPN   |           2.2 | 2026-09-01 |
-| POL   |           3.9 | 2026-09-01 |
+| POL   |           3.4 | 2026-10-01 |
 | TUR   |          29.8 | 2026-10-01 |
 | UKR   |          12   | 2026-11-01 |
 | USA   |           3.7 | 2026-11-01 |
@@ -150,7 +150,7 @@
 ## National Bank of Ukraine
 *Source: NBU open data API — official UAH/USD rate. The one economy in the panel under acute stress, so it anchors the high end of the stress-index scale.*
 
-- Latest official UAH/USD: **45.33** as of 2026-12-16 (4368 observations since 2015-01-01)
+- Latest official UAH/USD: **45.33** as of 2026-12-17 (4369 observations since 2015-01-01)
 - Money supply M3: **+14.2% YoY** as of 2026-11-01
 
 ![Ukraine](nbu_ukraine.png)
@@ -220,8 +220,8 @@
 
 **EUR/USD — illustrative 5-step nowcast** (Holt exponential smoothing):
 
-- last actual: **1.07 ** (2026-12-15)
-- 5-step forecast: **1.07 ** (95% band 1.04 … 1.1)
+- last actual: **1.07 ** (2026-12-16)
+- 5-step forecast: **1.07 ** (95% band 1.03 … 1.1)
 - in-sample RMSE 0.01 vs naive-model RMSE 0.01 — the smoother barely beats naive; treat as illustrative.
 
 *Not a trading model — a workflow demo with an explicit naive benchmark.*
@@ -274,19 +274,19 @@
 
 | country        |   govt_debt_gdp_pct |   gdp_growth_pct |   real_interest_pct |   r_minus_g_pp | verdict           |
 |:---------------|--------------------:|-----------------:|--------------------:|---------------:|:------------------|
-| United Kingdom |               130.7 |              1.4 |                -1.1 |           -2.5 | g>r — growing out |
-| United States  |               115.8 |              2.2 |                -1.3 |           -3.5 | g>r — growing out |
-| Spain          |               105.6 |              2.8 |               nan   |          nan   | insufficient data |
-| Italy          |                77.3 |              0.5 |                -1.3 |           -1.8 | g>r — growing out |
-| Poland         |                60.5 |              3.6 |               nan   |          nan   | insufficient data |
+| United Kingdom |               131.6 |              1.3 |                -1   |           -2.3 | g>r — growing out |
+| United States  |               117.6 |              2.2 |                -1.3 |           -3.5 | g>r — growing out |
+| Spain          |               105.4 |              2.6 |               nan   |          nan   | insufficient data |
+| Italy          |                77.3 |              0.6 |                -1.2 |           -1.8 | g>r — growing out |
+| Poland         |                60.5 |              3.8 |               nan   |          nan   | insufficient data |
 | Ukraine        |                58.7 |              1.8 |                 4.6 |            2.8 | r>g — watch       |
-| Turkiye        |                25.5 |              3.6 |               nan   |          nan   | insufficient data |
+| Turkiye        |                26.7 |              3.7 |               nan   |          nan   | insufficient data |
 | Germany        |                20.9 |              0.2 |               nan   |          nan   | insufficient data |
 | France         |               nan   |              0.8 |               nan   |          nan   | insufficient data |
 | Japan          |               nan   |              1.2 |                 1   |           -0.2 | g>r — growing out |
 
 ## Run history (DuckDB)
-*22 metrics appended this run; 106 runs recorded in `data/history.duckdb`. Each refresh appends a dated snapshot rather than overwriting the last one.*
+*22 metrics appended this run; 107 runs recorded in `data/history.duckdb`. Each refresh appends a dated snapshot rather than overwriting the last one.*
 
 ![Stress history](stress_history.png)
 
