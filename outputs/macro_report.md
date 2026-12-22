@@ -1,14 +1,14 @@
 # Macro Pulse — monitor report
 
 ## US Treasury yield curve
-*Source: U.S. Department of the Treasury — daily par yield curve (2015-01-02 → 2026-12-18, 2992 trading days)*
+*Source: U.S. Department of the Treasury — daily par yield curve (2015-01-02 → 2026-12-21, 2993 trading days)*
 
 ![Yield curve](yield_curve.png)
 
 ![Curve surface](curve_heatmap.png)
 
-- Latest 10Y−3M spread: **56 bp**
-- Latest 10Y−2Y spread: **17 bp**
+- Latest 10Y−3M spread: **57 bp**
+- Latest 10Y−2Y spread: **16 bp**
 
 **Inversion episodes detected (10Y−3M):**
 
@@ -81,7 +81,7 @@
 
 ![Policy rates](policy_rates.png)
 
-- Latest Bank Rate: **4.00%** as of 2026-12-18 (6815 observations since 2000-01-04)
+- Latest Bank Rate: **4.00%** as of 2026-12-21 (6816 observations since 2000-01-04)
 
 ## IMF monthly CPI (second SDMX provider)
 *Source: IMF Data (data.imf.org), CPI dataset — monthly headline CPI index*
@@ -150,7 +150,7 @@
 ## National Bank of Ukraine
 *Source: NBU open data API — official UAH/USD rate. The one economy in the panel under acute stress, so it anchors the high end of the stress-index scale.*
 
-- Latest official UAH/USD: **45.24** as of 2026-12-22 (4374 observations since 2015-01-01)
+- Latest official UAH/USD: **45.13** as of 2026-12-23 (4375 observations since 2015-01-01)
 - Money supply M3: **+14.2% YoY** as of 2026-11-01
 
 ![Ukraine](nbu_ukraine.png)
@@ -214,8 +214,8 @@
 
 **10Y-3M spread — illustrative 5-step nowcast** (Holt exponential smoothing):
 
-- last actual: **56.0 bp** (2026-12-18)
-- 5-step forecast: **48.09 bp** (95% band 16.3 … 79.88)
+- last actual: **57.0 bp** (2026-12-21)
+- 5-step forecast: **49.87 bp** (95% band 18.08 … 81.65)
 - in-sample RMSE 7.25 vs naive-model RMSE 5.39 — the smoother barely beats naive; treat as illustrative.
 
 *Not a trading model — a workflow demo with an explicit naive benchmark.*
@@ -252,11 +252,11 @@
 
 |                        |   CAGR_pct |   ann_vol_pct |   sharpe |   max_drawdown_pct |   total_return_pct |
 |:-----------------------|-----------:|--------------:|---------:|-------------------:|-------------------:|
-| curve-signal strategy  |       0.93 |          6.07 |     0.18 |             -25.28 |              11.57 |
-| buy & hold 10Y (proxy) |       0.35 |          7.58 |     0.08 |             -28.61 |               4.17 |
-| cash (3M bills)        |       2.22 |          0.12 |    17.73 |               0    |              29.79 |
+| curve-signal strategy  |       0.9  |          6.07 |     0.18 |             -25.28 |              11.19 |
+| buy & hold 10Y (proxy) |       0.32 |          7.58 |     0.08 |             -28.61 |               3.82 |
+| cash (3M bills)        |       2.22 |          0.12 |    17.74 |               0    |              29.81 |
 
-- Sample: 2991 trading days; time in cash: **24.7%**
+- Sample: 2992 trading days; time in cash: **24.7%**
 
 ## Real (PPP-adjusted) exchange rates
 *ECB nominal rates deflated by relative CPI (World Bank), Germany as euro-area proxy. The gap between nominal and real change is the two economies' inflation differential.*
@@ -288,7 +288,7 @@
 | Japan          |               nan   |              1.2 |                 1   |           -0.2 | g>r — growing out |
 
 ## Run history (DuckDB)
-*22 metrics appended this run; 110 runs recorded in `data/history.duckdb`. Each refresh appends a dated snapshot rather than overwriting the last one.*
+*22 metrics appended this run; 111 runs recorded in `data/history.duckdb`. Each refresh appends a dated snapshot rather than overwriting the last one.*
 
 ![Stress history](stress_history.png)
 
