@@ -1,14 +1,14 @@
 # Macro Pulse — monitor report
 
 ## US Treasury yield curve
-*Source: U.S. Department of the Treasury — daily par yield curve (2015-01-02 → 2026-12-23, 2995 trading days)*
+*Source: U.S. Department of the Treasury — daily par yield curve (2015-01-02 → 2026-12-24, 2996 trading days)*
 
 ![Yield curve](yield_curve.png)
 
 ![Curve surface](curve_heatmap.png)
 
-- Latest 10Y−3M spread: **57 bp**
-- Latest 10Y−2Y spread: **17 bp**
+- Latest 10Y−3M spread: **58 bp**
+- Latest 10Y−2Y spread: **19 bp**
 
 **Inversion episodes detected (10Y−3M):**
 
@@ -56,7 +56,7 @@
 | TRY        |  3067 | 2015-01-02 | 2026-12-23 |       54.9524 |             1839.59 |              4.48 |             -36.87 |           2.17 |
 | USD        |  3067 | 2015-01-02 | 2026-12-23 |        1.0678 |              -11.33 |              4.45 |             -23.44 |          -1.06 |
 
-- ECB deposit facility rate (latest): **2.75%** as of 2026-12-24
+- ECB deposit facility rate (latest): **2.75%** as of 2026-12-25
 
 ## Cross-country macro scorecard
 *Source: World Bank — World Development Indicators (1990:2026); z-scores vs each country's own history*
@@ -150,7 +150,7 @@
 ## National Bank of Ukraine
 *Source: NBU open data API — official UAH/USD rate. The one economy in the panel under acute stress, so it anchors the high end of the stress-index scale.*
 
-- Latest official UAH/USD: **44.96** as of 2026-12-25 (4377 observations since 2015-01-01)
+- Latest official UAH/USD: **44.82** as of 2026-12-28 (4380 observations since 2015-01-01)
 - Money supply M3: **+14.2% YoY** as of 2026-11-01
 
 ![Ukraine](nbu_ukraine.png)
@@ -215,8 +215,8 @@
 
 **10Y-3M spread — illustrative 5-step nowcast** (Holt exponential smoothing):
 
-- last actual: **57.0 bp** (2026-12-23)
-- 5-step forecast: **52.52 bp** (95% band 20.74 … 84.29)
+- last actual: **58.0 bp** (2026-12-24)
+- 5-step forecast: **53.94 bp** (95% band 22.16 … 85.71)
 - in-sample RMSE 7.25 vs naive-model RMSE 5.39 — the smoother barely beats naive; treat as illustrative.
 
 *Not a trading model — a workflow demo with an explicit naive benchmark.*
@@ -253,11 +253,11 @@
 
 |                        |   CAGR_pct |   ann_vol_pct |   sharpe |   max_drawdown_pct |   total_return_pct |
 |:-----------------------|-----------:|--------------:|---------:|-------------------:|-------------------:|
-| curve-signal strategy  |       0.89 |          6.06 |     0.18 |             -25.28 |              11.14 |
-| buy & hold 10Y (proxy) |       0.31 |          7.58 |     0.08 |             -28.61 |               3.77 |
-| cash (3M bills)        |       2.22 |          0.12 |    17.75 |               0    |              29.86 |
+| curve-signal strategy  |       0.89 |          6.06 |     0.18 |             -25.28 |              11.06 |
+| buy & hold 10Y (proxy) |       0.31 |          7.58 |     0.08 |             -28.61 |               3.69 |
+| cash (3M bills)        |       2.22 |          0.12 |    17.75 |               0    |              29.88 |
 
-- Sample: 2994 trading days; time in cash: **24.6%**
+- Sample: 2995 trading days; time in cash: **24.6%**
 
 ## Real (PPP-adjusted) exchange rates
 *ECB nominal rates deflated by relative CPI (World Bank), Germany as euro-area proxy. The gap between nominal and real change is the two economies' inflation differential.*
@@ -289,7 +289,7 @@
 | Japan          |               nan   |              1.2 |                 1   |           -0.2 | g>r — growing out |
 
 ## Run history (DuckDB)
-*22 metrics appended this run; 113 runs recorded in `data/history.duckdb`. Each refresh appends a dated snapshot rather than overwriting the last one.*
+*22 metrics appended this run; 114 runs recorded in `data/history.duckdb`. Each refresh appends a dated snapshot rather than overwriting the last one.*
 
 ![Stress history](stress_history.png)
 
