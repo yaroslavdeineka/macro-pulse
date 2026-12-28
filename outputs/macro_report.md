@@ -45,18 +45,18 @@
 
 | currency   |   obs | first      | last       |   latest_rate |   period_change_pct |   ann_vol_30d_pct |   max_drawdown_pct |   level_zscore |
 |:-----------|------:|:-----------|:-----------|--------------:|--------------------:|------------------:|-------------------:|---------------:|
-| CHF        |  3067 | 2015-01-02 | 2026-12-23 |        0.9249 |              -23.07 |              5.56 |             -25.07 |          -1.48 |
-| CZK        |  3067 | 2015-01-02 | 2026-12-23 |       24.47   |              -11.64 |              2.26 |             -18.07 |          -1.02 |
-| GBP        |  3067 | 2015-01-02 | 2026-12-23 |        0.8367 |                7.27 |              2.47 |             -11.4  |          -0.32 |
-| HUF        |  3067 | 2015-01-02 | 2026-12-23 |      366.83   |               15.08 |              6.74 |             -18.84 |           0.44 |
-| JPY        |  3067 | 2015-01-02 | 2026-12-23 |      172.73   |               18.95 |              5.87 |             -23.44 |           1.56 |
-| NOK        |  3067 | 2015-01-02 | 2026-12-23 |       10.625  |               17.51 |              6.56 |             -22.93 |           0.33 |
-| PLN        |  3067 | 2015-01-02 | 2026-12-23 |        4.4325 |                2.95 |              5.1  |             -16.59 |           0.37 |
-| SEK        |  3067 | 2015-01-02 | 2026-12-23 |       11.2235 |               18.51 |              4.1  |             -12.24 |           1.07 |
-| TRY        |  3067 | 2015-01-02 | 2026-12-23 |       54.9524 |             1839.59 |              4.48 |             -36.87 |           2.17 |
-| USD        |  3067 | 2015-01-02 | 2026-12-23 |        1.0678 |              -11.33 |              4.45 |             -23.44 |          -1.06 |
+| CHF        |  3069 | 2015-01-02 | 2026-12-28 |        0.9237 |              -23.17 |              5.47 |             -25.07 |          -1.5  |
+| CZK        |  3069 | 2015-01-02 | 2026-12-28 |       24.518  |              -11.46 |              2.23 |             -18.07 |          -0.97 |
+| GBP        |  3069 | 2015-01-02 | 2026-12-28 |        0.8354 |                7.1  |              2.56 |             -11.4  |          -0.34 |
+| HUF        |  3069 | 2015-01-02 | 2026-12-28 |      365.85   |               14.78 |              6.81 |             -18.84 |           0.41 |
+| JPY        |  3069 | 2015-01-02 | 2026-12-28 |      173.58   |               19.54 |              6.02 |             -23.44 |           1.6  |
+| NOK        |  3069 | 2015-01-02 | 2026-12-28 |       10.6288 |               17.55 |              6.55 |             -22.93 |           0.33 |
+| PLN        |  3069 | 2015-01-02 | 2026-12-28 |        4.443  |                3.2  |              5.26 |             -16.59 |           0.44 |
+| SEK        |  3069 | 2015-01-02 | 2026-12-28 |       11.2335 |               18.62 |              3.98 |             -12.24 |           1.09 |
+| TRY        |  3069 | 2015-01-02 | 2026-12-28 |       55.1446 |             1846.37 |              4.61 |             -36.87 |           2.17 |
+| USD        |  3069 | 2015-01-02 | 2026-12-28 |        1.0677 |              -11.34 |              4.44 |             -23.44 |          -1.06 |
 
-- ECB deposit facility rate (latest): **2.75%** as of 2026-12-25
+- ECB deposit facility rate (latest): **2.75%** as of 2026-12-28
 
 ## Cross-country macro scorecard
 *Source: World Bank — World Development Indicators (1990:2026); z-scores vs each country's own history*
@@ -150,7 +150,7 @@
 ## National Bank of Ukraine
 *Source: NBU open data API — official UAH/USD rate. The one economy in the panel under acute stress, so it anchors the high end of the stress-index scale.*
 
-- Latest official UAH/USD: **44.82** as of 2026-12-28 (4380 observations since 2015-01-01)
+- Latest official UAH/USD: **44.97** as of 2026-12-29 (4381 observations since 2015-01-01)
 - Money supply M3: **+14.2% YoY** as of 2026-11-01
 
 ![Ukraine](nbu_ukraine.png)
@@ -223,7 +223,7 @@
 
 **EUR/USD — illustrative 5-step nowcast** (Holt exponential smoothing):
 
-- last actual: **1.07 ** (2026-12-23)
+- last actual: **1.07 ** (2026-12-28)
 - 5-step forecast: **1.06 ** (95% band 1.03 … 1.09)
 - in-sample RMSE 0.01 vs naive-model RMSE 0.01 — the smoother barely beats naive; treat as illustrative.
 
@@ -289,7 +289,7 @@
 | Japan          |               nan   |              1.2 |                 1   |           -0.2 | g>r — growing out |
 
 ## Run history (DuckDB)
-*22 metrics appended this run; 114 runs recorded in `data/history.duckdb`. Each refresh appends a dated snapshot rather than overwriting the last one.*
+*22 metrics appended this run; 115 runs recorded in `data/history.duckdb`. Each refresh appends a dated snapshot rather than overwriting the last one.*
 
 ![Stress history](stress_history.png)
 
