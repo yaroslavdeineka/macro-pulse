@@ -1,14 +1,14 @@
 # Macro Pulse — monitor report
 
 ## US Treasury yield curve
-*Source: U.S. Department of the Treasury — daily par yield curve (2015-01-02 → 2026-12-28, 2997 trading days)*
+*Source: U.S. Department of the Treasury — daily par yield curve (2015-01-02 → 2026-12-29, 2998 trading days)*
 
 ![Yield curve](yield_curve.png)
 
 ![Curve surface](curve_heatmap.png)
 
-- Latest 10Y−3M spread: **54 bp**
-- Latest 10Y−2Y spread: **19 bp**
+- Latest 10Y−3M spread: **60 bp**
+- Latest 10Y−2Y spread: **22 bp**
 
 **Inversion episodes detected (10Y−3M):**
 
@@ -56,7 +56,7 @@
 | TRY        |  3070 | 2015-01-02 | 2026-12-29 |       55.0983 |             1844.74 |              4.54 |             -36.87 |           2.17 |
 | USD        |  3070 | 2015-01-02 | 2026-12-29 |        1.0662 |              -11.47 |              4.38 |             -23.44 |          -1.09 |
 
-- ECB deposit facility rate (latest): **2.75%** as of 2026-12-29
+- ECB deposit facility rate (latest): **2.75%** as of 2026-12-30
 
 ## Cross-country macro scorecard
 *Source: World Bank — World Development Indicators (1990:2026); z-scores vs each country's own history*
@@ -81,7 +81,7 @@
 
 ![Policy rates](policy_rates.png)
 
-- Latest Bank Rate: **4.00%** as of 2026-12-24 (6819 observations since 2000-01-04)
+- Latest Bank Rate: **4.00%** as of 2026-12-29 (6820 observations since 2000-01-04)
 
 ## IMF monthly CPI (second SDMX provider)
 *Source: IMF Data (data.imf.org), CPI dataset — monthly headline CPI index*
@@ -150,7 +150,7 @@
 ## National Bank of Ukraine
 *Source: NBU open data API — official UAH/USD rate. The one economy in the panel under acute stress, so it anchors the high end of the stress-index scale.*
 
-- Latest official UAH/USD: **45.10** as of 2026-12-30 (4382 observations since 2015-01-01)
+- Latest official UAH/USD: **45.23** as of 2026-12-31 (4383 observations since 2015-01-01)
 - Money supply M3: **+11.9% YoY** as of 2026-12-01
 
 ![Ukraine](nbu_ukraine.png)
@@ -215,8 +215,8 @@
 
 **10Y-3M spread — illustrative 5-step nowcast** (Holt exponential smoothing):
 
-- last actual: **54.0 bp** (2026-12-28)
-- 5-step forecast: **53.25 bp** (95% band 21.48 … 85.02)
+- last actual: **60.0 bp** (2026-12-29)
+- 5-step forecast: **55.49 bp** (95% band 23.73 … 87.26)
 - in-sample RMSE 7.25 vs naive-model RMSE 5.39 — the smoother barely beats naive; treat as illustrative.
 
 *Not a trading model — a workflow demo with an explicit naive benchmark.*
@@ -253,11 +253,11 @@
 
 |                        |   CAGR_pct |   ann_vol_pct |   sharpe |   max_drawdown_pct |   total_return_pct |
 |:-----------------------|-----------:|--------------:|---------:|-------------------:|-------------------:|
-| curve-signal strategy  |       0.89 |          6.06 |     0.18 |             -25.28 |              11.08 |
-| buy & hold 10Y (proxy) |       0.31 |          7.58 |     0.08 |             -28.61 |               3.72 |
-| cash (3M bills)        |       2.22 |          0.12 |    17.76 |               0    |              29.9  |
+| curve-signal strategy  |       0.87 |          6.06 |     0.17 |             -25.28 |              10.81 |
+| buy & hold 10Y (proxy) |       0.29 |          7.57 |     0.08 |             -28.61 |               3.46 |
+| cash (3M bills)        |       2.23 |          0.12 |    17.76 |               0    |              29.93 |
 
-- Sample: 2996 trading days; time in cash: **24.6%**
+- Sample: 2997 trading days; time in cash: **24.6%**
 
 ## Real (PPP-adjusted) exchange rates
 *ECB nominal rates deflated by relative CPI (World Bank), Germany as euro-area proxy. The gap between nominal and real change is the two economies' inflation differential.*
@@ -289,7 +289,7 @@
 | Japan          |               nan   |              1.2 |                 1   |           -0.2 | g>r — growing out |
 
 ## Run history (DuckDB)
-*22 metrics appended this run; 116 runs recorded in `data/history.duckdb`. Each refresh appends a dated snapshot rather than overwriting the last one.*
+*22 metrics appended this run; 117 runs recorded in `data/history.duckdb`. Each refresh appends a dated snapshot rather than overwriting the last one.*
 
 ![Stress history](stress_history.png)
 
